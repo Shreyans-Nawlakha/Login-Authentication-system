@@ -1,0 +1,7 @@
+Docker command for spinning up mariaDB for local dev running
+
+docker run -d --name mariadb-dev -p 3360:3306 -e MARIADB_ROOT_PASSWORD=pass@123 -e MARIADB_DATABASE=testdb -v mariadb-data:/var/lib/mysql mariadb:11
+
+command to open the console for mariaDB
+docker exec -it mariadb-dev mariadb -u root -ppass@123
+
